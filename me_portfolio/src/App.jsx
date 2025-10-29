@@ -44,7 +44,7 @@ function App() {
           </div>
           <div className="about-text">
             <h3>UI UX <span className="highlight">Designer</span></h3>
-            <p>I'm a passionate frontend developer with expertise in creating responsive and user-friendly web applications. With strong skills in HTML, CSS, JavaScript, and modern frameworks like React, I build beautiful interfaces that deliver exceptional user experiences.</p>
+            <p>I'm a passionate frontend developer with expertise in creating responsive and user-friendly web applications. With strong skills in HTML, CSS, JavaScript, and modern frameworks like React, I build beautiful interfaces that deliver exceptional user experiences using tools like Figma.</p>
           </div>
         </div>
       </section>
@@ -54,18 +54,19 @@ function App() {
         <div className="projects-grid">
           <div className="project-card">
             <div className="project-image">
-              <img src={project1} alt="Project 1" />
+              <img src={"/images/project4.jpg"} alt="GG" />
             </div>
             <div className="project-info">
-              <h3>Trackify Website</h3>
-              <p>A fully web application platform built with React and Vite, featuring for tracking system.</p>
+              <h3>GG Download Webapp</h3>
+              <p>A fully web application platform built with React and Vite, the GG mobile app can be downloaded through this webapp</p>
               <div className="project-tags">
                 <span>React</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
+                <span>Figma</span>
               </div>
               <div className="project-links">
-                <a href="https://www.figma.com/design/3LN66dgfEofkTzquMlVU0G/website-track?node-id=607-317&t=Rp5DWXOMXn9jJ6Ij-1" aria-label="View Live"><i className="fas fa-globe"></i> Live</a>
+                <a href="https://gg-zeta-seven.vercel.app/" aria-label="View Live"><i className="fas fa-globe"></i> Live</a>
               </div>
             </div>
           </div>
